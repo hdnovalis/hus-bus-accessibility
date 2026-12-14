@@ -1,5 +1,7 @@
 # Đi xe buýt đến HUS thuận tiện đến đâu?
 
+Chào bạn~
+
 Đây là dự án GIS đầu tiên của tôi
 Nếu bạn là người mới bắt đầu học GIS, tôi hy vọng dự án này có thể trở thành một nguồn tài liệu tham khảo khi bạn thực hiện những đề tài tương tự
 Nếu bạn là nhà nghiên cứu, giảng viên hoặc người có kinh nghiệm trong lĩnh vực GIS, tôi rất mong nhận được những ý kiến đóng góp và phản biện, đặc biệt về phương pháp nghiên cứu, cách xây dựng mô hình và diễn giải kết quả
